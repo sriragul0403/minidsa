@@ -1,0 +1,61 @@
+student_id,student_name,book_name,returned_date
+101,Arun,Data Structures,2025-09-15
+102,Meena,Operating Systems,2025-09-20
+103,Sriragul,Database Management,2025-09-25
+104,Priya,Computer Networks,2025-09-18
+105,Rahul,Software Engineering,2025-09-29
+106,Kavya,Digital Logic,2025-09-23
+107,Vinoth,Machine Learning,2025-09-25
+108,Deepa,Computer Architecture,2025-09-24
+109,Kiran,Compiler Design,2025-09-27
+110,Divya,Microprocessors,2025-09-28
+111,Suresh,Artificial Intelligence,2025-09-30
+112,Gokul,Operating Systems,2025-09-28
+113,Harini,Database Systems,2025-09-30
+114,Madhan,Data Analytics,2025-09-28
+115,Keerthi,Java Programming,2025-09-30
+116,Nisha,Software Testing,2025-10-01
+117,Bala,Web Development,2025-10-04
+118,Aravind,Cloud Computing,2025-10-07
+119,Santhosh,Python for AI,2025-10-09
+120,Revathi,Data Mining,2025-10-12
+121,Lakshmi,Internet of Things,2025-10-10
+122,Ranjith,Blockchain Basics,2025-10-12
+123,Sindhu,Software Project Mgmt,2025-10-15
+124,Arthi,Neural Networks,2025-10-17
+125,Vignesh,Data Warehousing,2025-10-19
+126,Karthik,Software Design,2025-10-21
+127,Pavithra,Cloud Security,2025-10-22
+128,Sri,Agile Methodology,2025-10-23
+129,Harish,Computer Vision,2025-10-25
+130,Divakar,Data Science,2025-10-26
+131,Ravi,Machine Learning,2025-10-22
+132,Monisha,AI Ethics,2025-10-23
+133,Varun,Software Eng.,2025-10-25
+134,Shalini,Big Data,2025-10-26
+135,Sachin,Mobile Computing,2025-10-27
+136,Vidhya,Digital Image Processing,2025-10-28
+137,Kaviya,Database Concepts,2025-10-29
+138,Murali,Networking Basics,2025-10-30
+139,Guna,Cloud Apps,2025-10-31
+140,Bhavana,Data Visualization,2025-11-01
+141,Ashok,Computer Graphics,2025-11-02
+142,Preethi,Deep Learning,2025-11-03
+143,Mukesh,Ethical Hacking,2025-11-04
+144,Siva,Cloud Infrastructure,2025-11-05
+145,Sneha,AI for Robotics,2025-11-06
+146,Vetri,Mobile App Dev,2025-11-07
+147,Gomathi,ML Algorithms,2025-11-08
+148,Kishore,Parallel Computing,2025-11-09
+149,Ajay,AI Fundamentals,2025-11-10
+150,Anu,Software Modelling,2025-11-11
+151,Navin,IoT Sensors,2025-11-12
+152,Vaishnavi,Advanced Java,2025-11-13
+153,Praveen,Operating Systems,2025-11-14
+154,Bhuvana,Data Structures,2025-11-15
+155,Dinesh,Data Management,2025-11-16
+156,Haritha,Machine Vision,2025-11-17
+157,Vinay,AI Projects,2025-11-18
+158,Gayathri,Networking Lab,2025-11-19
+159,Saranya,Software Testing,2025-11-20
+160,Ram,Data Analytics,2025-11-21
